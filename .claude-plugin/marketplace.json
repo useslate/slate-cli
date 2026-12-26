@@ -1,0 +1,11 @@
+{
+  "name": "slate-cli",
+  "owner": { "name": "Slate for YouTube", "email": "hello@useslate.app" },
+  "plugins": [
+    {
+      "name": "slate",
+      "source": "./",
+      "description": "Research, package, script and edit YouTube videos with the Slate CLI."
+    }
+  ]
+}

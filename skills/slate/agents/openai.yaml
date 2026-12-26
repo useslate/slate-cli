@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slate"
+  short_description: "Guide Slate CLI video editing workflows"
+  default_prompt: "Use $slate to sync my recorded media, reconcile script annotations with real clips, and start the edit."

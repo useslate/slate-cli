@@ -1,0 +1,10 @@
+{
+  "name": "slate",
+  "description": "Research, package, script and edit YouTube videos with the Slate CLI.",
+  "version": "1.0.0",
+  "author": { "name": "Slate for YouTube", "url": "https://useslate.app" },
+  "homepage": "https://useslate.app/cli",
+  "repository": "https://github.com/useslate/slate-cli",
+  "license": "MIT",
+  "keywords": ["youtube", "video-editing", "final-cut-pro", "premiere-pro"]
+}
