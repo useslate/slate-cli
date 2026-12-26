@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/hero.jpg" width="100%" alt="Tell Claude Code to edit your video. A mannequin cuts a long ribbon of film with a giant pair of scissors.">
+  <img src="assets/hero.jpg" width="100%" alt="Slate CLI. Edit YouTube videos from Claude Code. A mannequin swings a giant clapperboard whose face is a terminal prompt.">
 </p>
-
-<h1 align="center">Slate CLI</h1>
 
 <p align="center">
   <b>Your agent cuts your footage to your script, then hands you the edit in Final Cut Pro or Premiere.</b><br>
