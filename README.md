@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <img alt="Runs on macOS" src="https://img.shields.io/badge/macOS-ff9d2e?style=for-the-badge&logo=apple&logoColor=0d0a0a">
-  <img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude_Code-works-ff9d2e?style=for-the-badge&labelColor=0d0a0a">
-  <img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works-ff9d2e?style=for-the-badge&labelColor=0d0a0a">
-  <a href="https://useslate.app/pricing"><img alt="Needs a paid Slate account" src="https://img.shields.io/badge/Slate_account-paid-ff9d2e?style=for-the-badge&labelColor=0d0a0a"></a>
+  <img alt="Runs on macOS" src="https://img.shields.io/badge/macOS-e08a5f?style=for-the-badge&logo=apple&logoColor=171412">
+  <img alt="Works with Claude Code" src="https://img.shields.io/badge/Claude_Code-works-e08a5f?style=for-the-badge&labelColor=171412">
+  <img alt="Works with Codex" src="https://img.shields.io/badge/Codex-works-e08a5f?style=for-the-badge&labelColor=171412">
+  <a href="https://useslate.app/pricing"><img alt="Needs a paid Slate account" src="https://img.shields.io/badge/Slate_account-paid-e08a5f?style=for-the-badge&labelColor=171412"></a>
 </p>
 
 <p align="center">
